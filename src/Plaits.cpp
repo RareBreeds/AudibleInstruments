@@ -165,7 +165,9 @@ struct Plaits : Module {
 			bool pulse = false;
 			for (int c = 0; c < channels; c++) {
 				int activeEngine = voice[c].active_engine();
-				activeEngines[activeEngine] = true;
+				// -1 until the voice has rendered once (after a reset or a change in channel count)
+				if (activeEngine >= 0 && activeEngine < 16)
+					activeEngines[activeEngine] = true;
 				// Pulse the light if at least one voice is using a different engine.
 				if (activeEngine != patch.engine)
 					pulse = true;
