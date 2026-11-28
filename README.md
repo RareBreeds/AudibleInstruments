@@ -1,3 +1,9 @@
+> **This is a fork of [VCVRack/AudibleInstruments](https://github.com/VCVRack/AudibleInstruments)** for preparing bug
+> fixes before sending them back upstream. On top of VCV's `v2` branch, it fixes 23 memory bugs in Plaits,
+> Tides, Tides 2, Warps, Clouds, Marbles, Rings, Braids, Elements and Stages, found by fuzzing and static analysis: one commit per bug, each explaining the bug
+> and the fix. It builds against [RareBreeds/pichenettes-eurorack](https://github.com/RareBreeds/pichenettes-eurorack),
+> which has the DSP side of the fixes, until VCV's fork has them. For releases, use the
+> [VCV Library](https://library.vcvrack.com/AudibleInstruments).
 
 # Audible Instruments
 
